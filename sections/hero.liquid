@@ -1,0 +1,549 @@
+{{ 'purelane.css' | asset_url | stylesheet_tag }}
+
+<section
+  class="hero"
+  data-scene="1"
+  aria-labelledby="PurelaneHero-{{ section.id }}"
+>
+  <div class="hero-grid">
+
+    <!-- =====================================================
+         PRODUCT PROMISE BADGES
+         ===================================================== -->
+
+    {% if section.settings.badge_one != blank
+      or section.settings.badge_two != blank
+      or section.settings.badge_three != blank
+    %}
+      <div class="badges glass-2" aria-label="Product promises">
+
+        {% if section.settings.badge_one != blank %}
+          <div class="badge">
+            <span class="bi" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M12 21c0-6.5 3.5-11 8-12.5C20 15 16.5 20 12 21Z"/>
+                <path d="M12 21C12 14.5 8.5 10 4 8.5 4 15 7.5 20 12 21Z"/>
+              </svg>
+            </span>
+
+            <span>{{ section.settings.badge_one | escape }}</span>
+          </div>
+        {% endif %}
+
+        {% if section.settings.badge_two != blank %}
+          <div class="badge">
+            <span class="bi" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round">
+                <path d="M12 3 4.5 6v6.2c0 4.3 3.1 7.6 7.5 8.8 4.4-1.2 7.5-4.5 7.5-8.8V6L12 3Z"/>
+                <path d="m9 12 2.2 2.2L15.4 10"/>
+              </svg>
+            </span>
+
+            <span>{{ section.settings.badge_two | escape }}</span>
+          </div>
+        {% endif %}
+
+        {% if section.settings.badge_three != blank %}
+          <div class="badge">
+            <span class="bi" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round">
+                <circle cx="12" cy="12" r="8.4"/>
+                <path d="M6.4 17.6 17.6 6.4"/>
+              </svg>
+            </span>
+
+            <span>{{ section.settings.badge_three | escape }}</span>
+          </div>
+        {% endif %}
+
+      </div>
+    {% endif %}
+
+
+    <!-- =====================================================
+         HERO COPY
+         ===================================================== -->
+
+    <div class="hero-copy">
+
+      <h1
+        id="PurelaneHero-{{ section.id }}"
+        class="d1 rv in"
+      >
+        <span class="hero-heading-white">CLEAN</span><br><span class="hero-heading-white">THAT</span><br><span class="hero-heading-gold">LASTS</span>
+      </h1>
+
+      <div class="rule rv rv-d1 in" aria-hidden="true">
+        <i></i>
+
+        <svg viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.6"
+          stroke-linecap="round"
+          stroke-linejoin="round">
+          <path d="M12 21c0-6.5 3.5-11 8-12.5C20 15 16.5 20 12 21Z"/>
+          <path d="M12 21C12 14.5 8.5 10 4 8.5 4 15 7.5 20 12 21Z"/>
+        </svg>
+
+        <i></i>
+      </div>
+
+      {% if section.settings.description != blank %}
+        <div class="lede rv rv-d2 in">
+          {{ section.settings.description }}
+        </div>
+      {% endif %}
+
+      <div class="hero-cta rv rv-d3 in">
+
+        {% if section.settings.primary_button_text != blank %}
+          <a
+            class="btn btn-primary"
+            href="{{ section.settings.primary_button_link | default: routes.all_products_collection_url }}"
+          >
+            <span>{{ section.settings.primary_button_text | escape }}</span>
+
+          
+          </a>
+        {% endif %}
+
+        {% if section.settings.secondary_button_text != blank %}
+          <a
+            class="btn btn-ghost"
+            href="{{ section.settings.secondary_button_link | default: '#shop' }}"
+          >
+            {{ section.settings.secondary_button_text | escape }}
+          </a>
+        {% endif %}
+
+      </div>
+
+
+      <!-- MOBILE BADGES -->
+
+      {% if section.settings.badge_one != blank
+        or section.settings.badge_two != blank
+        or section.settings.badge_three != blank
+      %}
+        <div class="badgestrip rv rv-d4 in">
+
+          {% if section.settings.badge_one != blank %}
+            <div class="glass-2">
+              {{ section.settings.badge_one | escape }}
+            </div>
+          {% endif %}
+
+          {% if section.settings.badge_two != blank %}
+            <div class="glass-2">
+              {{ section.settings.badge_two | escape }}
+            </div>
+          {% endif %}
+
+          {% if section.settings.badge_three != blank %}
+            <div class="glass-2">
+              {{ section.settings.badge_three | escape }}
+            </div>
+          {% endif %}
+
+        </div>
+      {% endif %}
+
+    </div>
+
+
+    <!-- =====================================================
+         HERO PRODUCT STAGE
+         ===================================================== -->
+
+    <div
+      class="hero-prod"
+      id="PurelaneHeroProducts-{{ section.id }}"
+      aria-label="Purelane product offers"
+    >
+
+      <div class="hstage">
+
+        <!-- ================= SCENE 1 ================= -->
+
+        <div
+          class="hero-product-scene hero-product-scene--one is-active"
+          data-hero-scene="1"
+          aria-hidden="false"
+        >
+
+          <span
+            class="hero-product hero-product--kb pimg p-kbtl"
+            role="img"
+            aria-label="Purelane foaming kitchen cleaner spray bottle"
+          ></span>
+
+          <div class="glass-2 ptag">
+
+            <span class="lbl">
+              Single bottle
+            </span>
+
+            <span class="val">
+              <strong>₹200</strong>
+              <s>₹299</s>
+            </span>
+
+            <span class="cut">
+              33% off
+            </span>
+
+          </div>
+
+        </div>
+
+
+        <!-- ================= SCENE 2 ================= -->
+
+        <div
+          class="hero-product-scene hero-product-scene--two"
+          data-hero-scene="2"
+          aria-hidden="true"
+        >
+
+          <span
+            class="hero-product hero-product--tb pimg p-tbtl"
+            role="img"
+            aria-label="Purelane tap cleaner and limescale remover"
+          ></span>
+
+          <span
+            class="hero-product hero-product--kb pimg p-kbtl"
+            role="img"
+            aria-label="Purelane foaming kitchen cleaner"
+          ></span>
+
+          <div class="glass-2 ptag">
+
+            <span class="lbl">
+              Any 2 products
+            </span>
+
+            <span class="val">
+              <strong>₹349</strong>
+              <s>₹598</s>
+            </span>
+
+            <span class="cut">
+              Save ₹249
+            </span>
+
+          </div>
+
+        </div>
+
+
+        <!-- ================= SCENE 3 ================= -->
+
+        <div
+          class="hero-product-scene hero-product-scene--three"
+          data-hero-scene="3"
+          aria-hidden="true"
+        >
+
+          <span
+            class="hero-product hero-product--tb pimg p-tbtl"
+            role="img"
+            aria-label="Purelane tap cleaner and limescale remover"
+          ></span>
+
+          <span
+            class="hero-product hero-product--mb pimg p-mbtl"
+            role="img"
+            aria-label="Purelane metal cleaner"
+          ></span>
+
+          <span
+            class="hero-product hero-product--kb pimg p-kbtl"
+            role="img"
+            aria-label="Purelane foaming kitchen cleaner"
+          ></span>
+
+          <div class="glass-2 ptag">
+
+            <span class="lbl">
+              Any 3 products
+            </span>
+
+            <span class="val">
+              <strong>₹499</strong>
+              <s>₹897</s>
+            </span>
+
+            <span class="cut">
+              Save ₹398
+            </span>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- =================================================
+           SCENE DOTS
+           ================================================= -->
+
+      <div
+        class="hero-scene-controls hdots"
+        aria-label="Hero product slides"
+      >
+
+        <button
+          type="button"
+          class="hero-scene-dot is-active"
+          data-hero-target="1"
+          aria-label="Show 1 product"
+          aria-current="true">
+        </button>
+
+        <button
+          type="button"
+          class="hero-scene-dot"
+          data-hero-target="2"
+          aria-label="Show 2 products"
+          aria-current="false">
+        </button>
+
+        <button
+          type="button"
+          class="hero-scene-dot"
+          data-hero-target="3"
+          aria-label="Show 3 products"
+          aria-current="false">
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- =========================================================
+     HERO PRODUCT ROTATION
+     ========================================================= -->
+
+<script>
+(() => {
+  const initHero = () => {
+
+    const hero = document.querySelector(
+      '#PurelaneHeroProducts-{{ section.id }}'
+    );
+
+    if (!hero || hero.dataset.initialized === 'true') return;
+
+    hero.dataset.initialized = 'true';
+
+    const scenes = hero.querySelectorAll('[data-hero-scene]');
+    const dots = hero.querySelectorAll('[data-hero-target]');
+
+    if (!scenes.length) return;
+
+    let currentScene = 1;
+    let timer;
+
+    const showScene = (sceneNumber) => {
+
+      currentScene = sceneNumber;
+
+      scenes.forEach((scene) => {
+
+        const active =
+          Number(scene.dataset.heroScene) === sceneNumber;
+
+        scene.classList.toggle('is-active', active);
+        scene.setAttribute(
+          'aria-hidden',
+          active ? 'false' : 'true'
+        );
+      });
+
+      dots.forEach((dot) => {
+
+        const active =
+          Number(dot.dataset.heroTarget) === sceneNumber;
+
+        dot.classList.toggle('is-active', active);
+
+        dot.setAttribute(
+          'aria-current',
+          active ? 'true' : 'false'
+        );
+      });
+    };
+
+    const startRotation = () => {
+
+      clearInterval(timer);
+
+      timer = setInterval(() => {
+
+        const nextScene =
+          currentScene >= 3
+            ? 1
+            : currentScene + 1;
+
+        showScene(nextScene);
+
+      }, 3800);
+    };
+
+    dots.forEach((dot) => {
+
+      dot.addEventListener('click', () => {
+
+        showScene(
+          Number(dot.dataset.heroTarget)
+        );
+
+        startRotation();
+
+      });
+
+    });
+
+    hero.addEventListener('mouseenter', () => {
+      clearInterval(timer);
+    });
+
+    hero.addEventListener('mouseleave', () => {
+      startRotation();
+    });
+
+    showScene(1);
+    startRotation();
+  };
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initHero);
+  } else {
+    initHero();
+  }
+})();
+</script>
+
+
+{% schema %}
+{
+  "name": "Purelane Hero",
+  "tag": "section",
+  "class": "purelane-hero-section",
+
+  "settings": [
+   {
+      "type": "text",
+      "id": "heading_white_1",
+      "label": "Hero heading — Line 1",
+      "default": "CLEAN"
+    },
+    {
+      "type": "text",
+      "id": "heading_white_2",
+      "label": "Hero heading — Line 2",
+      "default": "THAT"
+    },
+    {
+      "type": "text",
+      "id": "heading_gold",
+      "label": "Hero heading — Gold",
+      "default": "LASTS"
+    },
+
+    {
+      "type": "richtext",
+      "id": "description",
+      "label": "Hero description",
+      "default": "<p>Homecare that works on the toughest grime, made from plants. Kind to your home, your family and the world outside it.</p>"
+    },
+
+    {
+      "type": "header",
+      "content": "Primary button"
+    },
+
+    {
+      "type": "text",
+      "id": "primary_button_text",
+      "label": "Button text",
+      "default": "SHOP NOW"
+    },
+
+    {
+      "type": "url",
+      "id": "primary_button_link",
+      "label": "Button link"
+    },
+
+    {
+      "type": "header",
+      "content": "Secondary button"
+    },
+
+    {
+      "type": "text",
+      "id": "secondary_button_text",
+      "label": "Button text",
+      "default": "HOW IT WORKS"
+    },
+
+    {
+      "type": "url",
+      "id": "secondary_button_link",
+      "label": "Button link"
+    },
+
+    {
+      "type": "header",
+      "content": "Product promises"
+    },
+
+    {
+      "type": "text",
+      "id": "badge_one",
+      "label": "First badge",
+      "default": "Plant powered"
+    },
+
+    {
+      "type": "text",
+      "id": "badge_two",
+      "label": "Second badge",
+      "default": "Safe for kids & pets"
+    },
+
+    {
+      "type": "text",
+      "id": "badge_three",
+      "label": "Third badge",
+      "default": "Zero harsh chemicals"
+    }
+  ],
+
+  "presets": [
+    {
+      "name": "Purelane Hero"
+    }
+  ]
+}
+{% endschema %}

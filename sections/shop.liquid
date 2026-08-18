@@ -1,0 +1,606 @@
+{% comment %}
+  Purelane — Shop / Product Grid
+  Uses extracted Purelane SVG product artwork.
+{% endcomment %}
+
+<section
+  id="shop"
+  class="sec purelane-shop"
+  data-scene="3"
+>
+  <div class="wrap">
+
+    <!-- SHOP HEADER -->
+    <div class="panel-head rv">
+
+      {% if section.settings.kicker != blank %}
+        <span class="kicker">
+          {{ section.settings.kicker | escape }}
+        </span>
+      {% endif %}
+
+      {% if section.settings.heading != blank %}
+        <h2 class="d2">
+          {{ section.settings.heading | escape }}
+        </h2>
+      {% endif %}
+
+      <div class="rule" aria-hidden="true">
+        <i></i>
+
+        <svg
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.6"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M12 21c0-6.5 3.5-11 8-12.5C20 15 16.5 20 12 21Z"/>
+          <path d="M12 21C12 14.5 8.5 10 4 8.5 4 15 7.5 20 12 21Z"/>
+        </svg>
+
+        <i></i>
+      </div>
+
+    </div>
+
+
+    <!-- PRODUCTS -->
+    <div class="shelf">
+
+      <!-- PRODUCT 1 -->
+      <article class="glass card rv">
+
+        <div class="shot">
+
+          <span class="pill">
+            {{ section.settings.product_1_badge | escape }}
+          </span>
+
+          <span
+            class="pimg p-tap"
+            role="img"
+            aria-label="{{ section.settings.product_1_title | escape }}"
+          ></span>
+
+        </div>
+
+        <h4>
+          {% if section.settings.product_1_link != blank %}
+            <a href="{{ section.settings.product_1_link }}">
+              {{ section.settings.product_1_title | escape }}
+            </a>
+          {% else %}
+            {{ section.settings.product_1_title | escape }}
+          {% endif %}
+        </h4>
+
+        <div class="rate">
+          <b>★ {{ section.settings.product_1_rating }}</b>
+          · {{ section.settings.product_1_reviews }} reviews
+        </div>
+
+        <div class="pr">
+          <strong>{{ section.settings.product_1_price }}</strong>
+
+          {% if section.settings.product_1_compare != blank %}
+            <s>{{ section.settings.product_1_compare }}</s>
+          {% endif %}
+
+          {% if section.settings.product_1_discount != blank %}
+            <em>{{ section.settings.product_1_discount }}</em>
+          {% endif %}
+        </div>
+
+        {% if section.settings.product_1_link != blank %}
+
+          <a
+            href="{{ section.settings.product_1_link }}"
+            class="btn btn-ghost btn-sm"
+          >
+            {{ section.settings.button_text | escape }}
+          </a>
+
+        {% else %}
+
+          <button
+            type="button"
+            class="btn btn-ghost btn-sm"
+          >
+            {{ section.settings.button_text | escape }}
+          </button>
+
+        {% endif %}
+
+      </article>
+
+
+      <!-- PRODUCT 2 -->
+      <article class="glass card rv rv-d1">
+
+        <div class="shot">
+
+          <span class="pill">
+            {{ section.settings.product_2_badge | escape }}
+          </span>
+
+          <span
+            class="pimg p-kitchen"
+            role="img"
+            aria-label="{{ section.settings.product_2_title | escape }}"
+          ></span>
+
+        </div>
+
+        <h4>
+          {% if section.settings.product_2_link != blank %}
+            <a href="{{ section.settings.product_2_link }}">
+              {{ section.settings.product_2_title | escape }}
+            </a>
+          {% else %}
+            {{ section.settings.product_2_title | escape }}
+          {% endif %}
+        </h4>
+
+        <div class="rate">
+          <b>★ {{ section.settings.product_2_rating }}</b>
+          · {{ section.settings.product_2_reviews }} reviews
+        </div>
+
+        <div class="pr">
+          <strong>{{ section.settings.product_2_price }}</strong>
+
+          {% if section.settings.product_2_compare != blank %}
+            <s>{{ section.settings.product_2_compare }}</s>
+          {% endif %}
+
+          {% if section.settings.product_2_discount != blank %}
+            <em>{{ section.settings.product_2_discount }}</em>
+          {% endif %}
+        </div>
+
+        {% if section.settings.product_2_link != blank %}
+
+          <a
+            href="{{ section.settings.product_2_link }}"
+            class="btn btn-ghost btn-sm"
+          >
+            {{ section.settings.button_text | escape }}
+          </a>
+
+        {% else %}
+
+          <button
+            type="button"
+            class="btn btn-ghost btn-sm"
+          >
+            {{ section.settings.button_text | escape }}
+          </button>
+
+        {% endif %}
+
+      </article>
+
+
+      <!-- PRODUCT 3 -->
+      <article class="glass card rv rv-d2">
+
+        <div class="shot">
+
+          <span class="pill">
+            {{ section.settings.product_3_badge | escape }}
+          </span>
+
+          <span
+            class="pimg p-metal"
+            role="img"
+            aria-label="{{ section.settings.product_3_title | escape }}"
+          ></span>
+
+        </div>
+
+        <h4>
+          {% if section.settings.product_3_link != blank %}
+            <a href="{{ section.settings.product_3_link }}">
+              {{ section.settings.product_3_title | escape }}
+            </a>
+          {% else %}
+            {{ section.settings.product_3_title | escape }}
+          {% endif %}
+        </h4>
+
+        <div class="rate">
+          <b>★ {{ section.settings.product_3_rating }}</b>
+          · {{ section.settings.product_3_reviews }} reviews
+        </div>
+
+        <div class="pr">
+          <strong>{{ section.settings.product_3_price }}</strong>
+
+          {% if section.settings.product_3_compare != blank %}
+            <s>{{ section.settings.product_3_compare }}</s>
+          {% endif %}
+
+          {% if section.settings.product_3_discount != blank %}
+            <em>{{ section.settings.product_3_discount }}</em>
+          {% endif %}
+        </div>
+
+        {% if section.settings.product_3_link != blank %}
+
+          <a
+            href="{{ section.settings.product_3_link }}"
+            class="btn btn-ghost btn-sm"
+          >
+            {{ section.settings.button_text | escape }}
+          </a>
+
+        {% else %}
+
+          <button
+            type="button"
+            class="btn btn-ghost btn-sm"
+          >
+            {{ section.settings.button_text | escape }}
+          </button>
+
+        {% endif %}
+
+      </article>
+
+
+      <!-- PRODUCT 4 -->
+      <article class="glass card rv rv-d3">
+
+        <div class="shot">
+
+          <span class="pill">
+            {{ section.settings.product_4_badge | escape }}
+          </span>
+
+          <span
+            class="pimg p-wm"
+            role="img"
+            aria-label="{{ section.settings.product_4_title | escape }}"
+          ></span>
+
+        </div>
+
+        <h4>
+          {% if section.settings.product_4_link != blank %}
+            <a href="{{ section.settings.product_4_link }}">
+              {{ section.settings.product_4_title | escape }}
+            </a>
+          {% else %}
+            {{ section.settings.product_4_title | escape }}
+          {% endif %}
+        </h4>
+
+        <div class="rate">
+          <b>★ {{ section.settings.product_4_rating }}</b>
+          · {{ section.settings.product_4_reviews }} reviews
+        </div>
+
+        <div class="pr">
+          <strong>{{ section.settings.product_4_price }}</strong>
+
+          {% if section.settings.product_4_compare != blank %}
+            <s>{{ section.settings.product_4_compare }}</s>
+          {% endif %}
+
+          {% if section.settings.product_4_discount != blank %}
+            <em>{{ section.settings.product_4_discount }}</em>
+          {% endif %}
+        </div>
+
+        {% if section.settings.product_4_link != blank %}
+
+          <a
+            href="{{ section.settings.product_4_link }}"
+            class="btn btn-ghost btn-sm"
+          >
+            {{ section.settings.button_text | escape }}
+          </a>
+
+        {% else %}
+
+          <button
+            type="button"
+            class="btn btn-ghost btn-sm"
+          >
+            {{ section.settings.button_text | escape }}
+          </button>
+
+        {% endif %}
+
+      </article>
+
+    </div>
+
+  </div>
+</section>
+
+
+{% schema %}
+{
+  "name": "Purelane Shop",
+  "tag": "section",
+  "class": "section-purelane-shop",
+
+  "settings": [
+
+    {
+      "type": "text",
+      "id": "kicker",
+      "label": "Kicker",
+      "default": "Bestsellers"
+    },
+
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Loved by 30,000 homes"
+    },
+
+    {
+      "type": "text",
+      "id": "button_text",
+      "label": "Button text",
+      "default": "Add to cart"
+    },
+
+
+    {
+      "type": "header",
+      "content": "Product 1 — Tap cleaner"
+    },
+
+    {
+      "type": "text",
+      "id": "product_1_badge",
+      "label": "Badge",
+      "default": "Best seller"
+    },
+
+    {
+      "type": "text",
+      "id": "product_1_title",
+      "label": "Product name",
+      "default": "Tap cleaner & limescale remover"
+    },
+
+    {
+      "type": "text",
+      "id": "product_1_rating",
+      "label": "Rating",
+      "default": "4.8"
+    },
+
+    {
+      "type": "text",
+      "id": "product_1_reviews",
+      "label": "Reviews",
+      "default": "237"
+    },
+
+    {
+      "type": "text",
+      "id": "product_1_price",
+      "label": "Price",
+      "default": "₹200"
+    },
+
+    {
+      "type": "text",
+      "id": "product_1_compare",
+      "label": "Compare at price",
+      "default": "₹299"
+    },
+
+    {
+      "type": "text",
+      "id": "product_1_discount",
+      "label": "Discount",
+      "default": "33% off"
+    },
+
+    {
+      "type": "url",
+      "id": "product_1_link",
+      "label": "Product link"
+    },
+
+
+    {
+      "type": "header",
+      "content": "Product 2 — Kitchen cleaner"
+    },
+
+    {
+      "type": "text",
+      "id": "product_2_badge",
+      "label": "Badge",
+      "default": "Best seller"
+    },
+
+    {
+      "type": "text",
+      "id": "product_2_title",
+      "label": "Product name",
+      "default": "Kitchen cleaner, foaming"
+    },
+
+    {
+      "type": "text",
+      "id": "product_2_rating",
+      "label": "Rating",
+      "default": "4.8"
+    },
+
+    {
+      "type": "text",
+      "id": "product_2_reviews",
+      "label": "Reviews",
+      "default": "254"
+    },
+
+    {
+      "type": "text",
+      "id": "product_2_price",
+      "label": "Price",
+      "default": "₹200"
+    },
+
+    {
+      "type": "text",
+      "id": "product_2_compare",
+      "label": "Compare at price",
+      "default": "₹299"
+    },
+
+    {
+      "type": "text",
+      "id": "product_2_discount",
+      "label": "Discount",
+      "default": "33% off"
+    },
+
+    {
+      "type": "url",
+      "id": "product_2_link",
+      "label": "Product link"
+    },
+
+
+    {
+      "type": "header",
+      "content": "Product 3 — Metal cleaner"
+    },
+
+    {
+      "type": "text",
+      "id": "product_3_badge",
+      "label": "Badge",
+      "default": "Top rated"
+    },
+
+    {
+      "type": "text",
+      "id": "product_3_title",
+      "label": "Product name",
+      "default": "Copper, bronze & brass cleaner"
+    },
+
+    {
+      "type": "text",
+      "id": "product_3_rating",
+      "label": "Rating",
+      "default": "4.8"
+    },
+
+    {
+      "type": "text",
+      "id": "product_3_reviews",
+      "label": "Reviews",
+      "default": "231"
+    },
+
+    {
+      "type": "text",
+      "id": "product_3_price",
+      "label": "Price",
+      "default": "₹200"
+    },
+
+    {
+      "type": "text",
+      "id": "product_3_compare",
+      "label": "Compare at price",
+      "default": "₹299"
+    },
+
+    {
+      "type": "text",
+      "id": "product_3_discount",
+      "label": "Discount",
+      "default": "33% off"
+    },
+
+    {
+      "type": "url",
+      "id": "product_3_link",
+      "label": "Product link"
+    },
+
+
+    {
+      "type": "header",
+      "content": "Product 4 — Washing machine"
+    },
+
+    {
+      "type": "text",
+      "id": "product_4_badge",
+      "label": "Badge",
+      "default": "New"
+    },
+
+    {
+      "type": "text",
+      "id": "product_4_title",
+      "label": "Product name",
+      "default": "Washing machine cleaner & descaler"
+    },
+
+    {
+      "type": "text",
+      "id": "product_4_rating",
+      "label": "Rating",
+      "default": "4.8"
+    },
+
+    {
+      "type": "text",
+      "id": "product_4_reviews",
+      "label": "Reviews",
+      "default": "183"
+    },
+
+    {
+      "type": "text",
+      "id": "product_4_price",
+      "label": "Price",
+      "default": "₹200"
+    },
+
+    {
+      "type": "text",
+      "id": "product_4_compare",
+      "label": "Compare at price",
+      "default": "₹299"
+    },
+
+    {
+      "type": "text",
+      "id": "product_4_discount",
+      "label": "Discount",
+      "default": "33% off"
+    },
+
+    {
+      "type": "url",
+      "id": "product_4_link",
+      "label": "Product link"
+    }
+
+  ],
+
+  "presets": [
+    {
+      "name": "Purelane Shop"
+    }
+  ]
+}
+{% endschema %}

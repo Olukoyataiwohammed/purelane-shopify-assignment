@@ -1,0 +1,126 @@
+{
+  "sections": {
+    "hero": {
+      "type": "hero",
+      "settings": {
+        "heading": "Clean\nThat\nLasts",
+        "description": "<p>Homecare that works on the toughest grime, made from plants. Kind to your home, your family and the world outside it.</p>",
+        "primary_button_text": "Shop now",
+        "secondary_button_text": "How it works",
+        "badge_one": "Plant powered",
+        "badge_two": "Safe for kids & pets",
+        "badge_three": "Zero harsh chemicals"
+      }
+    },
+
+    "shop": {
+      "type": "shop",
+      "settings": {}
+    },
+
+    "combos": {
+      "type": "combos",
+      "settings": {}
+    },
+
+    "bundles": {
+      "type": "bundles",
+      "settings": {}
+    },
+
+    "reviews": {
+      "type": "reviews",
+      "settings": {},
+      "blocks": {
+        "review_1": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "title": "Works like a charm",
+            "text": "Finally an eco option that cleans as well as the chemical detergent I used for years, and it smells better.",
+            "name": "Anita",
+            "product": "Laundry detergent",
+            "verified": true
+          }
+        },
+
+        "review_2": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "title": "Best dishwash ever",
+            "text": "Our old dishwash left my hands feeling dry. That stopped completely after we switched.",
+            "name": "Priya",
+            "product": "Dishwash gel",
+            "verified": true
+          }
+        },
+
+        "review_3": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "title": "Great product, great packaging",
+            "text": "Very soft on hands with a lovely fragrance, and it feels good to be using far less plastic.",
+            "name": "Sunita",
+            "product": "Liquid handwash",
+            "verified": true
+          }
+        },
+
+        "review_4": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "title": "Dog friendly",
+            "text": "We switched because chemical floor cleaners were setting off my dog's allergies. No reactions since.",
+            "name": "Rohit S.",
+            "product": "Floor cleaner",
+            "verified": true
+          }
+        },
+
+        "review_5": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "title": "Sparkling taps again",
+            "text": "Hard water had ruined our bathroom fittings. Two sprays and the scale wipes straight off, no scrubbing.",
+            "name": "Verified buyer",
+            "product": "Tap cleaner",
+            "verified": true
+          }
+        },
+
+        "review_6": {
+          "type": "review",
+          "settings": {
+            "rating": 5,
+            "title": "Fresh and effective",
+            "text": "The cleaning power is impressive and I love that the fragrance isn't overpowering.",
+            "name": "Meera",
+            "product": "Kitchen cleaner",
+            "verified": true
+          }
+        }
+      },
+
+      "block_order": [
+        "review_1",
+        "review_2",
+        "review_3",
+        "review_4",
+        "review_5",
+        "review_6"
+      ]
+    }
+  },
+
+  "order": [
+    "hero",
+    "shop",
+    "combos",
+    "bundles",
+    "reviews"
+  ]
+}

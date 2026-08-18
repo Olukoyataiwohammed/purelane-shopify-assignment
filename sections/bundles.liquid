@@ -1,0 +1,386 @@
+{% comment %}
+  Purelane — Build Your Bundle
+{% endcomment %}
+
+<section
+  class="sec purelane-bundles"
+  id="bundles"
+  data-scene="3"
+>
+  <div class="wrap">
+
+    <div class="glass sec-pad rv bundle-intro">
+
+      <div class="panel-head">
+
+        {% if section.settings.kicker != blank %}
+          <span class="kicker">
+            {{ section.settings.kicker | escape }}
+          </span>
+        {% endif %}
+
+        {% if section.settings.heading != blank %}
+          <h2 class="d2">
+            {{ section.settings.heading | escape }}
+          </h2>
+        {% endif %}
+
+        {% if section.settings.description != blank %}
+          <p class="lede">
+            {{ section.settings.description | escape }}
+          </p>
+        {% endif %}
+
+      </div>
+
+    </div>
+
+
+    <div class="tiers">
+
+      <!-- STARTER -->
+      <article class="glass tier rv">
+
+        <span class="tag">
+          {{ section.settings.starter_tag | escape }}
+        </span>
+
+        <div class="tierpix" aria-hidden="true">
+          <span
+            class="pimg p-combo2"
+            role="img"
+            aria-label="Purelane tap cleaner and kitchen cleaner combo pack"
+          ></span>
+        </div>
+
+        <div class="qty">
+          2
+          <small>Products</small>
+        </div>
+
+        <div class="price">
+          {{ section.settings.starter_price | escape }}
+          <s>{{ section.settings.starter_compare | escape }}</s>
+        </div>
+
+        <p class="body-s bundle-per-product">
+          {{ section.settings.starter_per_product | escape }}
+        </p>
+
+        <ul>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none"
+              stroke="currentColor"
+              stroke-width="2.4"
+              stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="m5 13 4 4L19 7"/>
+            </svg>
+            Pick any two products
+          </li>
+
+          <li>
+            <svg viewBox="0 0 24 24" fill="none"
+              stroke="currentColor"
+              stroke-width="2.4"
+              stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="m5 13 4 4L19 7"/>
+            </svg>
+            Free shipping across India
+          </li>
+        </ul>
+
+        <a class="btn btn-ghost" href="#shop">
+          Build this box
+        </a>
+
+      </article>
+
+
+      <!-- MOST POPULAR -->
+      <article class="glass tier best rv rv-d2">
+
+        <span class="tag">
+          {{ section.settings.popular_tag | escape }}
+        </span>
+
+        <div class="tierpix" aria-hidden="true">
+
+          <span
+            class="pimg p-kitchen"
+            role="img"
+            aria-label="Purelane foaming kitchen cleaner"
+          ></span>
+
+          <span
+            class="pimg p-tap"
+            role="img"
+            aria-label="Purelane tap cleaner and limescale remover"
+          ></span>
+
+          <span
+            class="pimg p-dish"
+            role="img"
+            aria-label="Purelane organic dishwash liquid gel"
+          ></span>
+
+        </div>
+
+        <div class="qty">
+          3
+          <small>Products</small>
+        </div>
+
+        <div class="price">
+          {{ section.settings.popular_price | escape }}
+          <s>{{ section.settings.popular_compare | escape }}</s>
+        </div>
+
+        <p class="body-s bundle-per-product">
+          {{ section.settings.popular_per_product | escape }}
+        </p>
+
+        <ul>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none"
+              stroke="currentColor"
+              stroke-width="2.4"
+              stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="m5 13 4 4L19 7"/>
+            </svg>
+            Pick any three products
+          </li>
+
+          <li>
+            <svg viewBox="0 0 24 24" fill="none"
+              stroke="currentColor"
+              stroke-width="2.4"
+              stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="m5 13 4 4L19 7"/>
+            </svg>
+            Covers kitchen and laundry
+          </li>
+
+          <li>
+            <svg viewBox="0 0 24 24" fill="none"
+              stroke="currentColor"
+              stroke-width="2.4"
+              stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="m5 13 4 4L19 7"/>
+            </svg>
+            Free shipping across India
+          </li>
+        </ul>
+
+        <a class="btn btn-primary" href="#shop">
+          Build this box
+
+          
+        </a>
+
+      </article>
+
+
+      <!-- WHOLE HOME -->
+      <article class="glass tier rv rv-d3">
+
+        <span class="tag">
+          {{ section.settings.whole_home_tag | escape }}
+        </span>
+
+        <div class="tierpix five" aria-hidden="true">
+
+          <span class="pimg p-kitchen"></span>
+          <span class="pimg p-tap"></span>
+          <span class="pimg p-floor"></span>
+          <span class="pimg p-toilet"></span>
+          <span class="pimg p-laundry"></span>
+
+        </div>
+
+        <div class="qty">
+          5
+          <small>Products</small>
+        </div>
+
+        <div class="price">
+          {{ section.settings.whole_home_price | escape }}
+          <s>{{ section.settings.whole_home_compare | escape }}</s>
+        </div>
+
+        <p class="body-s bundle-per-product">
+          {{ section.settings.whole_home_per_product | escape }}
+        </p>
+
+        <ul>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none"
+              stroke="currentColor"
+              stroke-width="2.4"
+              stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="m5 13 4 4L19 7"/>
+            </svg>
+            Pick any five products
+          </li>
+
+          <li>
+            <svg viewBox="0 0 24 24" fill="none"
+              stroke="currentColor"
+              stroke-width="2.4"
+              stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="m5 13 4 4L19 7"/>
+            </svg>
+            Every room in one order
+          </li>
+
+          <li>
+            <svg viewBox="0 0 24 24" fill="none"
+              stroke="currentColor"
+              stroke-width="2.4"
+              stroke-linecap="round"
+              stroke-linejoin="round">
+              <path d="m5 13 4 4L19 7"/>
+            </svg>
+            Free shipping across India
+          </li>
+        </ul>
+
+        <a class="btn btn-ghost" href="#shop">
+          Build this box
+        </a>
+
+      </article>
+
+    </div>
+
+  </div>
+</section>
+
+
+{% schema %}
+{
+  "name": "Bundles",
+  "tag": "section",
+  "class": "section-purelane-bundles",
+
+  "settings": [
+    {
+      "type": "text",
+      "id": "kicker",
+      "label": "Kicker",
+      "default": "Build your bundle"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "One box. Every room."
+    },
+    {
+      "type": "textarea",
+      "id": "description",
+      "label": "Description",
+      "default": "Mix and match across kitchen, laundry, home and skin. One flat price, no code needed, free shipping either way."
+    },
+
+    {
+      "type": "header",
+      "content": "Starter"
+    },
+    {
+      "type": "text",
+      "id": "starter_tag",
+      "label": "Tag",
+      "default": "Starter"
+    },
+    {
+      "type": "text",
+      "id": "starter_price",
+      "label": "Price",
+      "default": "₹349"
+    },
+    {
+      "type": "text",
+      "id": "starter_compare",
+      "label": "Compare price",
+      "default": "₹598"
+    },
+    {
+      "type": "text",
+      "id": "starter_per_product",
+      "label": "Per product",
+      "default": "Flat ₹174 per product"
+    },
+
+    {
+      "type": "header",
+      "content": "Most popular"
+    },
+    {
+      "type": "text",
+      "id": "popular_tag",
+      "label": "Tag",
+      "default": "Most popular"
+    },
+    {
+      "type": "text",
+      "id": "popular_price",
+      "label": "Price",
+      "default": "₹499"
+    },
+    {
+      "type": "text",
+      "id": "popular_compare",
+      "label": "Compare price",
+      "default": "₹897"
+    },
+    {
+      "type": "text",
+      "id": "popular_per_product",
+      "label": "Per product",
+      "default": "Flat ₹166 per product"
+    },
+
+    {
+      "type": "header",
+      "content": "Whole home"
+    },
+    {
+      "type": "text",
+      "id": "whole_home_tag",
+      "label": "Tag",
+      "default": "Whole home"
+    },
+    {
+      "type": "text",
+      "id": "whole_home_price",
+      "label": "Price",
+      "default": "₹799"
+    },
+    {
+      "type": "text",
+      "id": "whole_home_compare",
+      "label": "Compare price",
+      "default": "₹1495"
+    },
+    {
+      "type": "text",
+      "id": "whole_home_per_product",
+      "label": "Per product",
+      "default": "Flat ₹160 per product"
+    }
+  ],
+
+  "presets": [
+    {
+      "name": "Bundles"
+    }
+  ]
+}
+{% endschema %}

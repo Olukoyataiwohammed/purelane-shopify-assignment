@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="{{ request.locale.iso_code }}">
+  <head>
+    <meta charset="utf-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>
+      {% if page_title %}
+        {{ page_title }}
+      {% else %}
+        {{ shop.name }}
+      {% endif %}
+    </title>
+
+    {{ content_for_header }}
+
+    {{ 'purelane.css' | asset_url | stylesheet_tag }}
+  </head>
+
+  <body>
+    {{ content_for_layout }}
+
+    {{ 'purelane.js' | asset_url | script_tag }}
+  </body>
+</html>
